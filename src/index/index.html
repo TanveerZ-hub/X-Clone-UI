@@ -1,0 +1,197 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X.com</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-black text-white ">
+
+    <div class=" container w-full  flex justify-center mx-0 md:mx-auto ">
+
+        <div class=" first w-[20%%]  md:w-[8%]   ">
+            <div class="logo flex mr-7 mt-3.5 justify-center mb-4 md:justify-center items-center md:p-6 pl-7">
+                <svg class="invert md:w-5 w-9  md:fixed  " viewBox="0 0 24 24" aria-hidden="true"
+                    class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-16y2uox r-lwhw9o">
+                    <g>
+                        <path
+                            d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+                        </path>
+                    </g>
+                </svg>
+            </div>
+
+            <div class="sidebar flex md:fixed  flex-col p-2.5 gap-4 items-center">
+
+                <i
+                    class="fa-solid fa-house text-[24px]    flex cursor-pointer hover:bg-gray-900 w-[42px] justify-center text-center h-[42px] rounded-3xl "></i>
+                <i
+                    class="fa-solid fa-magnifying-glass text-[24px]    flex cursor-pointer hover:bg-gray-900 w-[42px] justify-center text-center h-[42px] rounded-3xl "></i>
+                <i
+                    class="fa-regular fa-bell text-[24px]  flex cursor-pointer hover:bg-gray-900 w-[42px]   justify-center text-center h-[42px] rounded-3xl "></i>
+                <i
+                    class="fa-regular fa-envelope text-[24px]  flex cursor-pointer hover:bg-gray-900 w-[42px]   justify-center text-center h-[42px] rounded-3xl "></i>
+                <i
+                    class="fa-solid fa-earth-americas text-[24px]  flex cursor-pointer hover:bg-gray-900 w-[42px]   justify-center text-center h-[42px] rounded-3xl "></i>
+                <i
+                    class="fa-solid fa-users text-[24px]   flex cursor-pointer hover:bg-gray-900 w-[42px]   justify-center text-center h-[42px] rounded-3xl"></i>
+                <i
+                    class="fa-regular fa-user text-[24px]   flex cursor-pointer hover:bg-gray-900 w-[42px]   justify-center text-center h-[42px] rounded-3xl"></i>
+                <i
+                    class="fa-solid fa-ellipsis text-[24px]   flex cursor-pointer hover:bg-gray-900 w-[42px]   justify-center text-center h-[42px] rounded-3xl"></i>
+                <i
+                    class="fa-solid fa-circle-user text-blue-300 text-[47px]   flex cursor-pointer hover:bg-gray-80900-[42px]   justify-center text-center h-[42px] rounded-3xl"></i>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="second  border-x-[0.1px] w-80% border-gray-500  md:w-[50%] ">
+            <div class="nav flex">
+                <div
+                    class="foryou  bg-transparent backdrop-blur-2xl cursor-pointer border-b hover:bg-[#24262b] w-1/2 h-12 flex justify-center items-center text-[17px] font">
+                    For you</div>
+                <div
+                    class="following  bg-transparent backdrop-blur-2xl cursor-pointer border-b hover:bg-[#24262b] w-1/2 h-12 flex justify-center items-center text-[17px] font">
+                    following</div>
+            </div>
+
+            <div class="profile h-20 w-[90%]  flex gap-3 p-7">
+                <i class="fa-solid fa-circle-user cursor-pointer text-[42px] text-gray-300 "></i>
+                <input class="  h-10 w-[75%] outline-none border-0 text-[20px]" type="text"
+                    placeholder="Whats happening?! ">
+            </div>
+            <span class=" m-16 text-blue-600 cursor-pointer "> <i class="fa-solid fa-earth-americas text-[20px]"></i>
+                Everyone can
+                reply</span>
+
+            <hr class="text-gray-400 mt-4 w-[86%] ml-16">
+
+            <div class="blueicons flex items-center gap-1 my-1.5 md:gap-5 relative  pl-2 md:my-4 md:pl-14">
+                <i class="fa-solid cursor-pointer  fa-image text-[17px] text-blue-700"></i>
+                <i class="fa-solid cursor-pointer  fa-note-sticky text-[17px] text-blue-700"></i>
+                <i class="fa-solid cursor-pointer  fa-earth-americas text-[17px] text-blue-700"></i>
+                <i class="fa-solid cursor-pointer fa-bars-progress text-[17px] text-blue-700"></i>
+                <i class="fa-solid cursor-pointer  fa-bars-progress text-[17px] text-blue-700"></i>
+                <i class="fa-solid cursor-pointer fa-face-smile text-[17px] text-blue-700"></i>
+                <i class="fa-solid cursor-pointer  fa-calendar-day text-[17px] text-blue-700"></i>
+                <i class="fa-solid cursor-pointer  fa-location-dot text-[17px] text-blue-700"></i>
+                <button
+                    class="h-[32px] w-[70px] absolute right-2.5 rounded-full text-[14px] text-black font-bold bg-gray-600 cursor-pointer">post</button>
+            </div>
+            <hr class="text-gray-400">
+
+            <div class="posts p-5">
+                <div class="id flex gap-2.5 ">
+                    <img class="h-12 rounded-[100px]" src="profile.jpg" alt="">
+                    <h2 class="text-[17px] hover:underline cursor-pointer font-bold">Muhammad Tanveer <i
+                            class="fa-solid fa-circle-check text-[15px]  text-blue-500"></i></h2>
+                    <p class="text-gray-500 cursor-pointer"> @Sherry_07 .6h ago </p>
+                </div>
+                <div class="post flex flex-col mt-2.5 mb-2 items-center justify-center">
+                    <p class=" md:pr-52 pb-10">. persuing passion for living ⚡ </p>
+                    <img class="h-[400px] w-[360px] border rounded-3xl cursor-pointer " src="me.jpg" alt="">
+                </div>
+
+                <div class="activity flex justify-around mt-3.5 mb-3">
+                    <i class="fa-solid fa-comment cursor-pointer">
+                        <p class=" text-[10px] mt-0.5">1.8k</p>
+                    </i>
+                    <i class="fa-solid fa-repeat cursor-pointer">
+                        <p class=" text-[10px] mt-0.5">11k</p>
+                    </i>
+                    <i class="fa-regular fa-heart cursor-pointer">
+                        <p class=" text-[10px] mt-0.5">10k</p>
+                    </i>
+                    <i class="fa-solid fa-bookmark cursor-pointer">
+                        <p class=" text-[10px] mt-0.5">3.9k</p>
+                    </i>
+                </div>
+                <hr class=" text-gray-500 ">
+            </div>
+
+
+
+            <div class="posts p-5">
+                <div class="id flex gap-2.5 ">
+                    <img class="h-12 rounded-[100px]" src="kp.jpg" alt="">
+                    <h2 class="text-[17px] hover:underline cursor-pointer font-bold">IbrahimxKiani <i
+                            class="fa-solid fa-circle-check text-[15px]  text-blue-500"></i></h2>
+                    <p class="text-gray-500 cursor-pointer"> @IbxK_03 .6h ago </p>
+                </div>
+                <div class="post flex flex-col mt-2.5 mb-2 items-center justify-center">
+                    <p class="pr-52 pb-10">.Chapri fit check </p>
+                    <img class="h-[400px] w-[360px] border rounded-3xl cursor-pointer " src="aa.jpg" alt="">
+                </div>
+
+                <div class="activity flex justify-around mt-3.5 mb-3">
+                    <i class="fa-solid fa-comment cursor-pointer">
+                        <p class=" text-[10px] mt-0.5">1.8k</p>
+                    </i>
+                    <i class="fa-solid fa-repeat cursor-pointer">
+                        <p class=" text-[10px] mt-0.5">11k</p>
+                    </i>
+                    <i class="fa-regular fa-heart cursor-pointer">
+                        <p class=" text-[10px] mt-0.5">10k</p>
+                    </i>
+                    <i class="fa-solid fa-bookmark cursor-pointer">
+                        <p class=" text-[10px] mt-0.5">3.9k</p>
+                    </i>
+                </div>
+                <hr class=" text-gray-500 ">
+            </div>
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+        <!-- THIRD __________________------------------------------------- -->
+
+        <div class=" sm:block hidden third w-[35%] pl-3 p-l-4 pt-2 flex items-center flex-col gap-4 ">
+            
+
+            <div class="search h-10 w-[83%] border-1 rounded-3xl pl-3 mb-3 flex justify-center items-center ">
+                <i class="fa-solid fa-magnifying-glass text-[16px] "></i>
+                <input class="  w-[89%] h-10 p-2.5 text-[17px] items-center border-none outline-0" type="search"
+                    placeholder="search">
+            </div>
+
+            <div class="subscribe h-[160px] w-[83%] mb-3 rounded-2xl border-[0.2px] p-2.5 flex flex-col gap-2">
+                <h2 class="text-2xl font-bold">Subscribe to premium</h2>
+                <p>Subscribe to unlock new features and if eligible, receive a share of revenue.</p>
+                <button
+                    class="h-[32px] w-[110px] cursor-pointer hover:bg-blue-600 rounded-3xl bg-blue-500">Subscribe</button>
+            </div>
+
+            <div class="happening h-[55vh]  flex flex-col gap-1.5 w-[83%] border rounded-2xl p-5">
+                <h2 class="text-[28px]">What's happening</h2>
+                <p class="text-2xl">Trending... </p>
+                <p class="hover:underline cursor-pointer">#FreePalestine. 1.9M posts</p>
+                <p class="hover:underline cursor-pointer">#standWithGaza 1.1M posts</p>
+                <p class="hover:underline cursor-pointer">#HBDElonMusk. 759K posts</p>
+                <p class="hover:underline cursor-pointer">#Cr7. 156K posts</p>
+                <p class="hover:underline cursor-pointer">#RonnieO'solvin 78k posts</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>
